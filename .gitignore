@@ -1,0 +1,21 @@
+# Ignore Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Ignore environment variable files
+.env
+.env.*
+
+# Ignore common Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code settings
+.vscode/

@@ -1,0 +1,6 @@
+# Requisitos do projeto
+streamlit
+requests
+beautifulsoup4
+google-generativeai
+python-dotenv
